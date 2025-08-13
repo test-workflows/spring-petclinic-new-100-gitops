@@ -2,5 +2,5 @@ petclinic:
   # This image tag can be automatically updated by invoking the workflow
   # included in this repository 
   image: quay.io/gfarache/spring-petclinic-new-100
-  tag: latest 
+  tag: 2f17c409a8382dca789e251bf7f31f08b5a26d28
   replicas: 1
